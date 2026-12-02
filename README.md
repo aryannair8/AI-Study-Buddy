@@ -1,4 +1,4 @@
-# AI Code Buddy
+# AI Study Buddy
 
 A Streamlit web app that acts as a 24/7 programming tutor for students. Ask a coding question, pick a language and difficulty level, and get a structured answer: **Approach**, **Code**, and a **Step-by-step Walkthrough** with time and space complexity.
 
